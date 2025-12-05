@@ -1,0 +1,297 @@
+/* -------------------- General -------------------- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('../images/background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(0,0,0,0.85);
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.7);
+}
+
+/* -------------------- Navbar -------------------- */
+.navbar {
+    width: 100%;
+    background-color: #111;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+}
+
+.navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFD700;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li {
+    margin-left: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #FFD700;
+}
+
+/* -------------------- Buttons -------------------- */
+button, .btn {
+    display: center;      /* make it block-level */
+    margin: 20px auto;   
+    background-color: #FFD700;
+    color: #111;
+    border: none;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+    background-color: #FFA500;
+}
+
+/* -------------------- Forms -------------------- */
+.form-container {
+    background-color: rgba(17,17,17,0.9);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-container h2 {
+    color: #FFD700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-container input, .form-container select, .form-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background-color: #222;
+    color: #fff;
+}
+
+.form-container input::placeholder,
+.form-container textarea::placeholder {
+    color: #ccc;
+}
+
+/* -------------------- Tables -------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: rgba(17,17,17,0.9);
+    color: #fff;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #FFD700;
+}
+
+table th {
+    background-color: #111;
+    color: #FFD700;
+}
+
+table tr:nth-child(even) {
+    background-color: rgba(255,215,0,0.05);
+}
+
+table tr:hover {
+    background-color: rgba(255,215,0,0.15);
+}
+
+/* -------------------- Cards -------------------- */
+.car-list {
+    display: flex;             /* make children horizontal */
+    flex-wrap: wrap;           /* wrap to next line if too many */
+    justify-content: center;   /* center horizontally */
+    gap: 20px;                 /* space between cards */
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.7); /* semi-transparent black overlay */
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px); /* frosted glass effect */
+    color: #fff;
+    max-width: 1200px;          /* optional, max width for container */
+}
+
+.car-card {
+    background-color: rgba(17, 17, 17, 0.425);
+    width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.car-card:hover {
+    transform: scale(1.05);
+}
+
+.car-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.car-card h3 {
+    color: #FFD700; /* golden text */
+    margin: 10px 0 5px 0;
+}
+
+.car-card p {
+    margin: 5px 0;
+    text-align: center;
+}
+
+.car-card .btn {
+    margin: 10px 0 15px 0;
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #FFD700; /* golden button */
+    color: #000;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.car-card .btn:hover {
+    background-color: #fff;
+}
+
+/* -------------------- Home Section -------------------- */
+/* =============================
+   Transparent Overlay Container
+   Golden-Black-White Theme
+============================= */
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.7); /* semi-transparent black overlay */
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px); /* optional for frosted glass effect */
+    color: #fff;
+}
+
+h2, h3 {
+    color:black; /* golden headings */
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+    margin-top: 20px;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #FFD700; /* golden border */
+    text-align: left;
+}
+
+table th {
+    background-color: rgba(255, 215, 0, 0.1); /* light golden header */
+}
+
+table tr:nth-child(even) {
+    background-color: rgba(255, 215, 0, 0.05); /* subtle golden stripes */
+}
+
+/* Buttons in golden theme */
+button, .btn, .generate-btn, .view-bill-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: fit-content;
+    width: fit-content;
+    padding: 8px 20px;
+    background-color: #FFD700;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .btn:hover, .generate-btn:hover, .view-bill-btn:hover {
+    background-color: #e6c200;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0,0,0,0.8); /* semi-transparent navbar */
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #FFD700;
+}
+     .brand {
+            width: 50%;
+            max-width: 100px;
+            background: rgba(0,0,0,0.85);
+            color: #FFD700;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            overflow: hidden;
+        }
